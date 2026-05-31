@@ -1,0 +1,11 @@
+scratch.md
+__pycache__/
+*.pkl
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+*.log
+

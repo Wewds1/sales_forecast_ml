@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Industrial Forecasting Studio</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero panel">
+      <p class="eyebrow">Industrial ML</p>
+      <h1>Industrial Forecasting Studio</h1>
+      <p class="lede">A monochrome FastAPI app for exploring a clean, deployment-ready forecasting workflow.</p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="grid">
+      <article class="panel form-panel">
+        <div class="section-head">
+          <h2>Forecast inputs</h2>
+          <span>Model-backed estimate</span>
+        </div>
+        <form id="forecast-form" class="form-grid"></form>
+        <button id="predict-btn" class="button" type="button">Run forecast</button>
+      </article>
+
+      <article class="panel result-panel">
+        <div class="section-head">
+          <h2>Prediction</h2>
+          <span>Output in USD</span>
+        </div>
+        <div id="prediction" class="prediction">Load the model and submit inputs.</div>
+        <pre id="metrics" class="metrics"></pre>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <h2>Figures</h2>
+        <span>Generated from the training pipeline</span>
+      </div>
+      <div id="figures" class="figure-grid"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
